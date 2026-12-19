@@ -1,0 +1,38 @@
+# Unity generated files (regenerated on open)
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+
+# Visual Studio / Rider generated files
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.apk
+*.unitypackage
+
+# Unity Asset Store
+/Assets/AssetStoreTools*
+
+# Builds
+*.app
+
+# Crashlytics / Unity Analytics
+crashlytics*.json
+
+# OS files
+.DS_Store
+Thumbs.db
