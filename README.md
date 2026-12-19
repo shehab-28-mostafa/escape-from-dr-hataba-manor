@@ -3,7 +3,7 @@
 First-person horror escape game built in Unity 6. This repository contains **Part 1** of a three-member team project: the **core game loop, UI/HUD, main menu, player controller, and audio systems**.
 
 > **Team division**
-> - **Part 1 — Core game loop, UI & HUD** (this repo)
+> - **Part 1 — Core game loop, UI & HUD**
 > - Part 2 — House construction (geometry builders, imported model)
 > - Part 3 — Textures & interactive props (texture generators, puzzles)
 
